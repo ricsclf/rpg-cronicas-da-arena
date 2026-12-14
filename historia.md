@@ -42,6 +42,8 @@ O protagonista se une aos **elfos** no conflito contra os **orcs** — e o capí
 
 O capítulo introduz o **sistema de reputação com as raças** e fecha com o confronto contra o herói orc.
 
+**A dualidade do relógio:** a classe élfica desbloqueada no fim do Capítulo 1, a **Sentinela**, é mais forte de dia — acumula Reserva rápido sob o sol, como os elfos do jogo de cartas. Os orcs são o inverso: mais fracos de dia, perigosos à noite. O capítulo mostra isso na prática: patrulhas élficas dominam o vale durante o dia e recuam ao entardecer; os clãs orcs evitam o sol e atacam depois que ele cai. Quem controla o horário controla a guerra — e o protagonista aprende a escolher quando lutar.
+
 > Nota de bastidores: não deixar claro, neste capítulo, qual é a origem da energia que corrompeu os orcs — em especial, nenhuma ligação explícita com a energia que o reino humano protege atrás da barreira. Para o jogador, fica só o que os elfos afirmam: orcs são elfos corrompidos por uma energia maligna.
 
 ### Capítulo 3 — O arco da irmã
