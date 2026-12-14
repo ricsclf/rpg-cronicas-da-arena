@@ -32,11 +32,17 @@ Os irmãos se aventuram juntos, liderados por Aldric. Começa no vilarejo humano
 
 Objetivo emocional: o jogador precisa amar o vilarejo, a irmã e o reino antes de qualquer virada. A história não avança rápido demais — vilarejo, missões contra monstros e worldbuilding com calma. Em cada reino/povo, o protagonista encontra um herói do jogo de cartas e desbloqueia uma nova classe.
 
-### Capítulo 2 — O Vale Disputado
+### Capítulo 2 — Elfos × Orcs
 
-Uma aldeia humana na fronteira vive sob proteção dos vampiros em troca de um tributo de sangue "voluntário": ninguém morre por causa do tributo, mas ninguém é livre. Os lobisomens querem libertar a aldeia, mas não controlam totalmente as transformações e já mataram inocentes.
+O protagonista se une aos **elfos** no conflito contra os **orcs** — e o capítulo apresenta as visões diferentes dos dois povos sobre a mesma guerra.
 
-O protagonista conhece os dois lados antes de escolher — não há lado inocente. O capítulo introduz o **sistema de reputação com as raças**. No final, ele enfrenta o herói da raça rejeitada (vampiro ou lobisomem, conforme a escolha).
+**A visão dos elfos:** os orcs são elfos corrompidos por uma energia maligna. Para os elfos, não se trata de uma guerra contra outro povo, e sim de conter uma corrupção que deformou os seus — cada orc é uma prova viva do que essa energia faz, e deixar a corrupção se espalhar seria condenar mais elfos ao mesmo destino. É com essa certeza que eles lutam, e é essa a versão que o protagonista ouve primeiro, lutando ao lado deles.
+
+**A visão dos orcs:** eles não se veem como corrompidos nem como elfos caídos. São um povo próprio, com clãs, território e modo de vida — e veem os elfos como parentes que os rejeitaram e agora querem exterminá-los em nome de uma "pureza" que só existe na cabeça deles. Para os orcs, a guerra dos elfos não é contenção: é extermínio disfarçado de misericórdia.
+
+O capítulo introduz o **sistema de reputação com as raças** e fecha com o confronto contra o herói orc.
+
+> Nota de bastidores: não deixar claro, neste capítulo, qual é a origem da energia que corrompeu os orcs — em especial, nenhuma ligação explícita com a energia que o reino humano protege atrás da barreira. Para o jogador, fica só o que os elfos afirmam: orcs são elfos corrompidos por uma energia maligna.
 
 ### Capítulo 3 — O arco da irmã
 
@@ -83,4 +89,4 @@ Guardião, Ladino, Feiticeiro e Druida (detalhes e habilidades na planilha "rpg 
 
 ## Propostas ainda não confirmadas (não tratar como decisão)
 
-Pingente dos irmãos; escola da irmã para crianças resgatadas; estátua de Aldric na praça; companheiros específicos; finais sugeridos (redenção, tragédia ou agridoce); Aldric ordenar neutralidade no Vale e a escolha ser a primeira desobediência; irmã preferir os lobisomens e poder discordar da escolha; herói derrotado no Capítulo 2 sobreviver/fugir; ganhar a classe da raça escolhida; escalada do tributo vampírico; ataque lobisomem na lua cheia com a aldeia no meio.
+Pingente dos irmãos; escola da irmã para crianças resgatadas; estátua de Aldric na praça; companheiros específicos; finais sugeridos (redenção, tragédia ou agridoce); herói orc derrotado no Capítulo 2 sobreviver/fugir; ganhar a classe élfica ao se unir aos elfos.
