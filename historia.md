@@ -48,11 +48,29 @@ O capítulo introduz o **sistema de reputação com as raças** e fecha com o co
 
 > Nota de bastidores: não deixar claro, neste capítulo, qual é a origem da energia que corrompeu os orcs — em especial, nenhuma ligação explícita com a energia que o reino humano protege atrás da barreira. Para o jogador, fica só o que os elfos afirmam: orcs são elfos corrompidos por uma energia maligna.
 
-### Capítulo 3 — O arco da irmã
+### Capítulo 3 — A missão especial e a Eterogênese
 
-Só aqui acontece o desaparecimento da irmã. O protagonista, trabalhando para o reino, desconfia dos abusos, é mandado caçar os Esquecidos e enfrenta a líder deles em batalha — descobre que é a própria irmã. Ela conta tudo; ele não acredita de primeira, investiga, reúne provas e se junta a ela. Lutam juntos por um tempo.
+#### O que o jogador sabe
 
-Numa batalha contra uma força do reino liderada por Aldric — o comandante que criou os dois — a irmã morre pelas mãos dele.
+No início, a irmã é enviada a uma **missão especial**. O protagonista e o jogador não sabem o destino, o objetivo nem o que acontece com ela. A história permanece no ponto de vista do protagonista: nenhuma cena paralela, trecho jogável da irmã ou pista sobre sua transformação deve revelar a missão antes do fim do capítulo.
+
+#### Campanha jogável — proposta de encadeamento
+
+1. **O comboio.** Na ausência da irmã, o protagonista escolta uma remessa de Solária. Os invasores ignoram as provisões e levam apenas um caixote lacrado. Sabiam exatamente o que procuravam.
+2. **O lacre.** O manifesto registra comida e ferramentas, mas o número do lacre liga o caixote a éter estabilizado destinado a um posto oficialmente desativado. O protagonista vai ao posto para descobrir quem tinha acesso ao manifesto verdadeiro.
+3. **O desvio.** Alguém do posto alterou o horário do comboio e marcou a carga. Ouvir essa pessoa ou entregá-la à guarda muda quem confia no protagonista e por qual caminho ele descobre o ponto de entrega.
+4. **Os abrigos.** Parte da carga sustenta um abrigo de feridos na fronteira. O restante precisa chegar a um segundo abrigo. Cumprir a ordem da patrulha ou ajudar na entrega muda a forma como o protagonista chega à mesma porta.
+5. **O reencontro.** No abrigo, ele reconhece a irmã pela voz antes de ver os sinais físicos. Na proposta, foi ela quem pediu a carga para ajudar a si mesma e ao soldado que encontrou. Só aqui ela conta o que aconteceu, e o jogador descobre a história junto com o protagonista.
+
+#### O que aconteceu nas Terras Etéreas — revelado só no final
+
+Solária enviou espiões para reunir informações sobre os Eterianos. Nas Terras Etéreas, alguns sofreram mutações ou morreram pela exposição. A irmã, ladina, foi enviada **sozinha e em sigilo para recuperar as informações**, não para resgatar a patrulha. Ela encontra um soldado ainda vivo com os relatórios.
+
+Em vez da terra arrasada que esperava, ela encontra um ecossistema vivo, bonito e diferente de tudo o que conhecia. Durante a missão, uma exposição breve e intensa a éter de polaridade inversa desencadeia uma **Eterogênese gradual**. É um evento raro: uma exposição assim costuma matar. Os olhos mudam, o cabelo perde pigmento, surgem filamentos luminosos e aumenta a sensibilidade solar. Ela esconde a condição por medo de perseguição e procura ajuda entre os Eterianos para sobreviver. Em Mirélion, conhece uma civilização que não corresponde à imagem monstruosa defendida por Solária. O risco de retração do Véu explica por que certas correntes defendem a Noite Eterna, sem fazer dessa a posição de todos os Eterianos.
+
+**Em aberto:** o que provoca a descarga, o destino do soldado, como Aldric descobre a condição dela e o papel dos Esquecidos nesta versão. As passagens do roteiro anterior sobre a morte da irmã não definem seu desfecho nesta versão.
+
+### Capítulo 4 — Em aberto
 
 ## A queda do protagonista
 
