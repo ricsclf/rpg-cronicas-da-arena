@@ -10,6 +10,11 @@ O protagonista é órfão. Na infância, uma falha na barreira mágica que prote
 
 O jogo se passa, na maior parte do tempo, com os irmãos jogando **juntos**: são aventureiros liderados por Aldric, e a irmã é uma **ladina**.
 
+## O motivo do ataque (decisão de Ricardo, 16/12/2026)
+
+Entre os eterianos existe uma facção religiosa fanática. Foi ela que atacou os humanos: para essa facção, a comemoração ao deus sol iluminando a noite — o festival das lanternas — é uma blasfêmia. A explosão que abre a brecha na barreira serve para deixar os eterianos invadirem; os pais do protagonista morrem no ataque protegendo os filhos.
+
+
 ## O segredo do reino
 
 Séculos atrás, uma catástrofe mágica tornou parte do continente inabitável. Magos antigos ergueram uma barreira que protege o reino — mas ela precisa ser alimentada com energia mágica.
