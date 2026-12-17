@@ -6,10 +6,10 @@ Atualizado em 17/12/2026. Este documento consolida as decisões atuais sobre sis
 
 | Momento | O que acontece |
 | --- | --- |
-| Criação | Personalização de aparência. Escolha inicial entre Guerreiro, Ladino, Mago e Padre. |
+| Criação | Personalização de aparência. Escolha inicial entre Guerreiro, Ladino, Arcanista e Sacerdote Solar. |
 | Prólogo / primeiro combate | Depois da abertura de infância, a primeira parte jogável é um combate tutorial com Aldric. A abertura do roteiro apresenta ataque básico na fase 1, H2 e H3 na fase 2 e H4 na fase 3. A antiga fase 4 **não é condição para H5**: vale o nível 2 de classe. |
 | Primeira volta ao vilarejo (Cap. 1) | Depois da fase 2, primeiro contato com NPCs, loja, ferreiro, equipamento e distribuição de atributos. |
-| Rota da Falha (Cap. 1) | Mapa de viagem para seguir a investigação. Cada destino carrega separadamente; viajar faz o tempo passar. Missões principais levam às pistas necessárias; secundárias dão histórias locais e recompensas sem travar a investigação. O capítulo fecha com a heroína elfa. O duelo não concede automaticamente a Sentinela. |
+| Rota da Falha (Cap. 1) | Mapa de viagem para seguir a investigação. Cada destino carrega separadamente; viajar faz o tempo passar. Missões principais levam às pistas necessárias; secundárias dão histórias locais e recompensas sem travar a investigação. O capítulo fecha com uma heroína elfa que luta como Sentinela, adaptada para chefe. O duelo não concede automaticamente a classe. |
 | Capítulo 2 | O conflito entre elfos e orcs introduz a reputação racial. |
 | Meio do Capítulo 2 | Ao encontrar os orcs, abre a **Arena de Combate** deles. Duelo é esporte e motivo de orgulho entre os orcs. Os primeiros confrontos são contra bots; depois, a arena libera duelos contra outros jogadores. É o primeiro PvP do RPG. Quantidade de duelos introdutórios e regras de pareamento ainda abertas. |
 | Capítulo 3 | A irmã parte numa missão especial. Jogador e protagonista só descobrem o que houve no fim, pelo ponto de vista do protagonista. Nenhuma mecânica nova foi confirmada como prêmio do capítulo. |
@@ -32,23 +32,65 @@ Cosméticos começam no nível 6 de classe: pose/emote no 6; arma temática prev
 
 ## Equipamentos
 
-O **nível do item** define o valor dos atributos fixos. A **raridade** define apenas quantos subatributos a peça sorteia: comum (branca) 0, incomum (verde) 1, rara (azul) 2, épica (roxa) 3, lendária (amarela) 4. Dois itens equivalentes do mesmo nível têm valores fixos iguais, mesmo que sejam de raridades diferentes.
+O **nível do item** define o valor dos atributos fixos. A **raridade** define apenas quantos subatributos a peça sorteia: comum (branca) 0, incomum (verde) 1, rara (azul) 2, épica (roxa) 3, lendária (amarela) 4. Dois itens equivalentes do mesmo nível têm valores fixos iguais em raridades diferentes.
 
 | Peça | Pesada | Média | Leve |
 | --- | --- | --- | --- |
 | Arma (principal / secundário) | END / STR | DEX / LUK | INT / WIS |
-| Cabeça | Precisão direta | HP direto | CHA |
-| Roupa | END | END | END |
-| Luvas | STR | DEX | INT |
-| Botas | WIS | WIS | WIS |
+| Chapéu (cabeça) | Precisão direta | Precisão direta | Precisão direta |
+| Roupa | HP direto | HP direto | HP direto |
+| Luvas | ATK direto da família pesada | ATK direto da família média | ATK direto da família leve |
+| Botas | VEL direta | VEL direta | VEL direta |
 
-Cada peça de armadura tem só um bônus fixo; a arma tem dois atributos fixos além do ATK próprio. A pesada privilegia vida e tem menos ATK próprio na proposta de teste. Subatributos sorteados dão bônus **diretos** (HP, ATK, precisão, crítico, esquiva ou MP são exemplos de teste), não pontos em STR, DEX, END etc. A média pretendida do bônus sorteado é metade do efeito fixo equivalente; por exemplo, 100 END equivalem a 2.000 HP, então um bônus direto de HP poderia ter média de 1.000 e rolar de 800 a 1.200. As faixas, a curva por nível e a oferta de raridades na campanha continuam abertas.
+Cada peça de armadura tem um único bônus fixo. A arma mantém ATK próprio e dois atributos fixos. O ATK direto da luva é somado ao ataque, não convertido em STR, DEX ou INT. Os subatributos sorteados também dão bônus diretos (por exemplo HP, ATK, Precisão, Crítico, Esquiva, MP e VEL), sem acrescentar atributos primários. Os valores definitivos por nível, a faixa de VEL sorteada e o valor das botas não estão fechados. **+100 VEL nas botas** foi premissa de teste, não valor confirmado.
+
+Na apresentação do item, um bônus aditivo aparece como **Precisão +20%**. Quem tem 120% e equipa esse item passa a 140%, não 144%. Comparar classes com o mesmo nível de chapéu e os mesmos sorteios iguala a Precisão bruta; os sets de exemplo podem divergir porque o sorteio de cada um é diferente.
 
 ## Referência de combate e atributos
 
-Cada jogador escolhe uma ação no seu turno, então os adversários agem. Atributos por ponto: END +20 HP; STR +2 ATK físico direto; INT +2 ATK mágico; DEX +1,5 ATK perfurante e +0,25 ponto percentual de precisão; WIS +5 MP e +0,4% de cura; CHA +0,5% de dano e HP de invocações; LUK +0,25 ponto percentual de crítico e +0,1 de esquiva. ATK = ATK da arma + bônus do atributo usado pela habilidade. O dano crítico é 175%; o sistema não usa redução genérica por armadura. Escudos podem absorver dano antes do HP.
+| Atributo | Efeito por ponto |
+| --- | --- |
+| END | +20 HP |
+| STR | +2 ATK físico |
+| INT | +2 ATK etérico |
+| DEX | +1,5 ATK perfurante e +0,2 VEL (5 DEX = 1 VEL) |
+| WIS | +5 MP (Reserva de Éter) e +0,4% de cura |
+| CHA | +0,5% de dano e HP de invocações (legado/futuro) |
+| LUK | +0,25 ponto percentual de crítico e +0,1 de esquiva |
 
-Metas iniciais de PvP entre sets comparáveis: **4–5 rodadas** para DPS de alvo único, **cerca de 7** para DPS de área e **cerca de 12** para tank × suporte. Regra de teste: dano direto PvP limitado a 45% do HP máximo do alvo por ação; não é teto de PvE. Simulação de planilha não equivale a playtest nem prova chance de vitória equilibrada. Os custos finais das habilidades, faixas de loot e balanceamento competitivo ainda não estão fechados.
+**STR, INT e DEX não dão Precisão.** Todas as classes começam com 100% de Precisão; bônus fixos e sorteados dos equipamentos somam à base. Precisão bruta pode passar de 100%; a chance de acerto é limitada depois de esquiva e penalidades. DEX, botas e subatributos são as fontes de VEL. LUK não dá VEL.
+
+ATK = ATK próprio da arma + ATK direto do equipamento + bônus do atributo usado pela habilidade. Dano crítico é 175%; não há redução genérica por armadura. Escudo absorve dano antes do HP.
+
+### Barra de turnos por Velocidade
+
+Cada combatente começa com a barra vazia. As barras enchem na proporção da VEL. Ao completar a barra, o combatente executa uma ação e reinicia só a própria barra. Os demais mantêm o progresso. Com **100 contra 60 VEL**, a ordem inicial é **mais rápido → mais lento → mais rápido → mais rápido → mais lento**. Ações consecutivas não apagam o progresso do inimigo. O desempate para barras que completam juntas e a contagem da duração de efeitos continuam em aberto.
+
+### Balanceamento: resultados de teste, não regras
+
+Metas iniciais entre sets comparáveis: **4–5 rodadas** para DPS de alvo único, **cerca de 7** para DPS em área e **cerca de 12** para defensor × suporte. Com ordem dinâmica, é útil medir também o tempo da barra e o número de ações de cada lado. Teto de teste no PvP: dano direto limitado a 45% do HP máximo do alvo por ação, sem aplicar esse teto ao PvE.
+
+A bancada usou nível 100, sets lendários com subatributos de exemplo por classe, dia/noite fixos, rotações predefinidas, acertos/críticos sorteados e 2.000 simulações por confronto em cada período. Não usou bônus sorteado de VEL nem custos de habilidades ainda indefinidos. Os resultados abaixo pertencem à hipótese **+100 VEL nas botas e 1 VEL por DEX**, não à regra vigente de 0,2. Nesse cenário, Ladino teve 595 VEL, Sentinela 465 e as outras classes 298. O modelo não equivale a partidas reais nem mede a taxa de vitória do jogo.
+
+| Duelo | Maior taxa de vitória de dia | Maior taxa de vitória à noite |
+| --- | --- | --- |
+| Guerreiro × Ladino | Ladino ≈100% | Ladino ≈100% |
+| Guerreiro × Arcanista | Arcanista 79% (6% empates) | Arcanista 80% (5% empates) |
+| Guerreiro × Sacerdote Solar | Sacerdote Solar ≈100% | Sacerdote Solar ≈100% |
+| Guerreiro × Sentinela | Sentinela ≈100% | Sentinela ≈100% |
+| Guerreiro × Caçador | Caçador 56% (7% empates) | Caçador 98% |
+| Ladino × Arcanista | Ladino ≈100% | Ladino ≈100% |
+| Ladino × Sacerdote Solar | Ladino ≈100% | Ladino ≈100% |
+| Ladino × Sentinela | Ladino ≈100% | Ladino ≈100% |
+| Ladino × Caçador | Ladino ≈100% | Ladino ≈100% |
+| Arcanista × Sacerdote Solar | Sacerdote Solar ≈100% | Sacerdote Solar ≈100% |
+| Arcanista × Sentinela | Arcanista 75% | Arcanista 99% |
+| Arcanista × Caçador | Arcanista 70% | Caçador 67% |
+| Sacerdote Solar × Sentinela | Sacerdote Solar ≈100% | Sacerdote Solar ≈100% |
+| Sacerdote Solar × Caçador | Sacerdote Solar ≈100% | Sacerdote Solar 99% |
+| Sentinela × Caçador | Caçador 53% | Caçador 84% |
+
+Com VEL igualada, Sacerdote Solar e Arcanista voltaram a levar vantagem contra o Ladino. Na análise de sensibilidade com 0,25 VEL por DEX, o Sacerdote voltou a ter vantagem de dia, mas o Ladino ainda dominou os outros quatro confrontos. A conversão confirmada de 0,2 ainda precisa de nova rodada de testes. Não usar os prazos e resultados antigos da planilha como resultados da regra atual.
 
 ## Classes e habilidades vigentes
 
