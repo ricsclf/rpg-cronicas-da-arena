@@ -10,9 +10,13 @@ O protagonista é órfão. Na infância, uma falha na barreira mágica que prote
 
 O jogo se passa, na maior parte do tempo, com os irmãos jogando **juntos**: são aventureiros liderados por Aldric, e a irmã é uma **ladina**.
 
-## O motivo do ataque (decisão de Ricardo, 16/12/2026)
+## O motivo do ataque (decisão de Ricardo e Paulo Vitor, 16–17/12/2026)
 
-Entre os eterianos existe uma facção religiosa fanática. Foi ela que atacou os humanos: para essa facção, a comemoração ao deus sol iluminando a noite — o festival das lanternas — é uma blasfêmia. A explosão que abre a brecha na barreira serve para deixar os eterianos invadirem; os pais do protagonista morrem no ataque protegendo os filhos.
+Entre os eterianos existe uma facção religiosa fanática: para ela, a comemoração ao deus sol iluminando a noite — o festival das lanternas — é uma blasfêmia. Mas os eterianos **não invadem o vilarejo pessoalmente**: eles sabotam a barreira e deixam os monstros entrarem (trazem os monstros até a brecha). Quem invade e mata são os monstros; os pais do protagonista morrem no ataque protegendo os filhos.
+
+Ninguém sabe que foram os eterianos. Para todo mundo, foi um acidente: a barreira falhou e os monstros entraram. A sabotagem é um mistério que o protagonista descobre mais tarde na história, pela investigação.
+
+Depois do ataque, os sobreviventes vão para um vilarejo mais perto da capital — pode ser o mesmo vilarejo reconstruído, para dar menos trabalho de produção.
 
 
 ## O segredo do reino
