@@ -81,6 +81,14 @@ O confronto impede novas vítimas, mas não resolve a falha da barreira. Antes d
 
 **5.4 | O confronto no marco.** Os irmãos encontram Kaelith tentando impedir que a falha avance ainda mais para o lado humano. Ela sabotou a barreira para atingir os orcs e não esperava afetar também os humanos. Tenta conter a consequência que não planejou, sem se arrepender do ataque aos orcs. Quando o protagonista pergunta por que não avisou o acampamento, ela responde: “Porque eu precisava que eles ainda estivessem lá.” A missão termina no confronto com a Sentinela Kaelith, não numa reconciliação. A adaptação da classe Sentinela para chefe permanece como direção; o desfecho da luta e o destino de Kaelith ficam em aberto.
 
+## Proposta de epílogo — Festa e Arena Orc
+
+**Ideia para o fim do Capítulo 1; ainda não implementada.** Depois do confronto com Kaelith, os irmãos retornam ao acampamento orc. A comemoração é pela volta dos sobreviventes, não pela derrota de Kaelith. O homem que os irmãos resgataram está de volta ao lado da irmã e marca o ritmo dos tambores batendo uma caneca na mesa.
+
+Os orcs abrem uma roda de duelos no centro do acampamento. Quando um lutador cai, o outro o ajuda a levantar. Um guarda convida o protagonista a participar: “Você já lutou do nosso lado. Agora vem lutar com a gente. Por gosto, dessa vez.”
+
+**Desbloqueio proposto:** a festa apresenta e libera a Arena Orc no fim do capítulo. O primeiro duelo é amistoso e opcional, contra um orc controlado pelo jogo. Mais adiante, a arena libera duelos contra outros jogadores, como primeira modalidade de PvP do RPG. Não é preciso aceitar o duelo na festa para encerrar o capítulo. O resultado da luta com Kaelith e o destino dela continuam em aberto.
+
 ## Mapa e ritmo
 
 O jogador escolhe o destino no mapa; cada área é instanciada e a viagem faz passar o tempo. Secundárias dão contexto e recompensas sem reter pistas essenciais. A estimativa original para o capítulo era 18–30 missões ou 4–7 horas sem farm; é uma meta de roteiro, não uma duração testada.
