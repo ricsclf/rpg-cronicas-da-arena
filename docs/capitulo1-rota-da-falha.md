@@ -2,9 +2,9 @@
 
 Roteiro jogável | Atualização de 20 de dezembro de 2026
 
-Os irmãos investigam a falha da barreira. A primeira missão acontece no vilarejo agrícola, a poucos quilômetros do vilarejo natal. A rota segue diretamente para o rio, depois para o posto de fronteira e o acampamento élfico. A missão da mina foi removida.
+Os irmãos investigam a falha da barreira. A primeira missão acontece no vilarejo agrícola, a poucos quilômetros do vilarejo natal. A rota segue para o rio, o posto de fronteira, o acampamento élfico e os acampamentos orcs. A missão da mina foi removida. A investigação em território orc, que antes abriria o Capítulo 2, agora faz parte do mesmo Capítulo 1.
 
-Decisões de roteiro: cada fase fecha com um miniboss; a última fecha com a heroína elfa como chefe do capítulo. Ela luta como Sentinela, adaptada para chefe. Os elfos interrogam o guarda do mapa por suspeita de sabotagem e acham que os irmãos vieram libertá-lo. No desfecho, o ponto marcado no mapa em território orc faz os irmãos e os elfos suspeitarem dos orcs. A culpa dos orcs não é confirmada.
+O primeiro encontro com Kaelith não encerra o capítulo. Ele leva os irmãos a suspeitar dos orcs; o confronto acontece depois, no marco em território orc. A falha investigada nesta rota é distinta da falha da infância.
 
 A sequência da primeira missão foi aprovada em 20/12; os detalhes de implementação e números de combate continuam como propostas. As pistas obrigatórias ficam nas missões principais; as secundárias aprofundam os conflitos locais e não travam a rota. Cada destino é carregado separadamente e viajar faz o tempo passar.
 
@@ -61,21 +61,23 @@ O confronto impede novas vítimas, mas não resolve a falha da barreira. Antes d
 
 **3.2 | O rastro do guarda.** Uma patrulha encontra sangue na estrada antiga e pegadas em direção à mata. O guarda e o mapa não voltaram. Os protocolos de recebimento dos pedidos documentam que a Coroa foi avisada. Proposta para a cena: uma ordem manda registrar os casos como ataques isolados. Isso levanta a suspeita de encobrimento sem explicar o segredo da barreira nem o que Aldric sabe.
 
-**3.3 | Miniboss: o Quebra-Portões.** Ao anoitecer, os irmãos defendem o posto enquanto os últimos moradores cruzam o pátio. O chefe fortalece as criaturas menores que o acompanham, o que dá valor a escolher o alvo, acertar vários inimigos ou proteger a retirada. Fechada a defesa, os irmãos seguem o rastro do guarda até a floresta. O capitão permanece com os sobreviventes. O guarda não volta com os irmãos nesta fase: a patrulha élfica o encontrou primeiro.
+**3.3 | Miniboss: o Quebra-Portões.** Ao anoitecer, os irmãos defendem o posto enquanto os últimos moradores cruzam o pátio. O chefe fortalece as criaturas menores que o acompanham, o que dá valor a escolher o alvo, acertar vários inimigos ou proteger a retirada. Fechada a defesa, os irmãos seguem o rastro do guarda até a floresta. O capitão permanece com os sobreviventes. O guarda não volta com os irmãos nesta fase: o grupo de Kaelith o capturou primeiro.
 
 ## Missão 4 — O Ponto no Mapa
 
-**4.1 | Atrás do guarda desaparecido.** Os irmãos chegam a um abrigo de pedra e encontram a capa ensanguentada e sinais de que alguém tratou o ferimento antes de levá-lo. Na floresta, a irmã reconhece a faixa de vegetação morta vista próxima à barreira. Quando os irmãos perguntam pelo guarda na entrada do acampamento, a patrulha acha que são soldados de Solária enviados para libertá-lo.
+**4.1 | A ex-comandante.** O grupo da Sentinela Kaelith capturou o guarda ferido perto da barreira e tratou seu ferimento. Kaelith era uma comandante élfica que se orgulhava de lutar na linha de frente e considerava os orcs inferiores. Perdeu o posto e as honras por crimes de guerra contra orcs inocentes. Foram elfos da própria companhia que a denunciaram. Sua conduta não representa todo o seu povo.
 
-**4.2 | O interrogatório.** A comandante élfica encontrou o guarda perto de uma rachadura, com o trecho circulado no mapa. Ela suspeita que ele sabotou a barreira. Ele explica que o capitão marcou pontos para vistoria depois dos relatos de mutação. A comandante manda verificar a versão, mas ordena a transferência do preso. Ao ver o curativo voltar a sangrar, a irmã tenta ampará-lo; o protagonista se põe entre ela e a patrulha. A comandante interpreta o gesto como uma tentativa de libertação e assume a luta.
+**4.2 | O interrogatório e a pista.** Kaelith quer saber até onde a falha atingiu os humanos e se o guarda descobriu sua autoria. Quando confirma que ele não sabe que foi ela, libera-o por conta própria. Kaelith mostra aos irmãos um dado verdadeiro, o ponto do registro mais antigo em território orc, e conduz o protagonista à conclusão errada de que os orcs causaram a falha. A irmã distingue local de autoria. Não há luta para libertar o guarda. Os irmãos seguem para território orc para investigar: o capítulo continua.
 
-**4.3 | Chefe final: a Sentinela élfica.** A heroína do jogo de cartas luta com uma adaptação de Sentinela: marcas se acendem conforme a Reserva cresce. Ao completar a carga, ela ergue a arma e anuncia a Rajada da Reserva. O jogador tem um turno inteiro para preparar a resposta. A irmã avisa na primeira vez: “Olha a arma dela. Se for se proteger, é agora.” A rajada consome a Reserva e abre espaço para atacar antes de a chefe carregar de novo. Não há outro miniboss nesta fase. Identidade nominal e números do combate ficam em aberto.
+## Missão 5 — Os Acampamentos Orcs
 
-**4.4 | A última marca.** Vencido o duelo, o protagonista baixa a arma e a irmã termina o curativo ali mesmo. Os dois ficam para comparar os mapas. O diário da patrulha registra sinais no trecho rachado de antes de o guarda receber o mapa. Os elfos aceitam que ele vistoriava o trecho e o liberam.
+**5.1 | O acampamento abandonado.** Os irmãos seguem o mapa até as tendas derrubadas. Enfrentam animais menores alterados pelo éter e ouvem uma batida no curral. Não é uma pessoa presa: é um javali de criação também transformado, preso por uma corda de manejo. O javali arranca a porteira e é o miniboss da chegada. Depois da luta, os irmãos notam que alguém abriu as outras baias por fora e que pegadas de vários tamanhos acompanham as rodas das carroças. São sinais de evacuação, não de retirada militar.
 
-Ao alinhar os mapas pelos marcos da barreira, os dois grupos veem um ponto que só está no mapa élfico, em território orc. É o local do registro mais antigo; as outras ocorrências aparecem depois, na direção das terras élficas e humanas. Por causa desse ponto, os irmãos e os elfos passam a acreditar que os orcs sabotaram a barreira. Seguir essa pista abre o Capítulo 2. O mapa sustenta a suspeita dos personagens, não comprova quem causou a falha.
+**5.2 | O resgate e a testemunha.** As carroças levam a um segundo acampamento, onde guerreiros orcs protegem famílias deslocadas pela falha. Uma moradora pede ajuda para encontrar o irmão, que ficou para trás tentando soltar os animais. Os irmãos o encontram vivo e o trazem de volta; os guardas abrem passagem e trazem uma maca. Não há luta com o comandante orc. O sobrevivente conta que, antes do clarão, ouviu uma voz em élfico mandando que descesse pela trilha baixa. Não viu quem falou.
 
-Progressão: vencer a heroína não libera a classe Sentinela. A classe é desbloqueada no nível 10 de reputação com os elfos.
+**5.3 | A vigia.** A moradora leva os irmãos a um abrigo de pastores onde esconde a elfa que deu o aviso. A antiga vigia de Kaelith conta que recebeu ordens de manter a trilha baixa livre, mas não alertar o acampamento orc. Quando viu o homem subindo, desobedeceu e gritou. Ela não viu o instante da sabotagem. Conta também que Kaelith voltará ao marco antes do amanhecer. Os irmãos seguem pela trilha que não apareceu no mapa mostrado por Kaelith. Nenhuma luta interrompe o resgate ou o relato da vigia.
+
+**5.4 | O confronto no marco.** Os irmãos encontram Kaelith tentando impedir que a falha avance ainda mais para o lado humano. Ela sabotou a barreira para atingir os orcs e não esperava afetar também os humanos. Tenta conter a consequência que não planejou, sem se arrepender do ataque aos orcs. Quando o protagonista pergunta por que não avisou o acampamento, ela responde: “Porque eu precisava que eles ainda estivessem lá.” A missão termina no confronto com a Sentinela Kaelith, não numa reconciliação. A adaptação da classe Sentinela para chefe permanece como direção; o desfecho da luta e o destino de Kaelith ficam em aberto.
 
 ## Mapa e ritmo
 
