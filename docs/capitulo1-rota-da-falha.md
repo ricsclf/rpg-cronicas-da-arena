@@ -69,9 +69,11 @@ O confronto impede novas vítimas, mas não resolve a falha da barreira. Antes d
 
 **4.2 | O interrogatório e a pista.** Kaelith quer saber até onde a falha atingiu os humanos e se o guarda descobriu sua autoria. Quando confirma que ele não sabe que foi ela, libera-o por conta própria. Kaelith mostra aos irmãos um dado verdadeiro, o ponto do registro mais antigo em território orc, e conduz o protagonista à conclusão errada de que os orcs causaram a falha. A irmã distingue local de autoria. Não há luta para libertar o guarda. Os irmãos seguem para território orc para investigar: o capítulo continua.
 
+**4.3 | A chegada ao acampamento orc.** Seguindo o mapa, os irmãos avistam as tendas derrubadas. Antes de entrar, enfrentam animais menores alterados pelo éter. Uma batida vem do curral junto à entrada: um javali de criação, também transformado e preso por uma corda de manejo, arranca a porteira e investe contra eles do lado de fora. O javali é o miniboss que encerra a Missão 4.
+
 ## Missão 5 — Os Acampamentos Orcs
 
-**5.1 | O acampamento abandonado.** Os irmãos seguem o mapa até as tendas derrubadas. Enfrentam animais menores alterados pelo éter e ouvem uma batida no curral. Não é uma pessoa presa: é um javali de criação também transformado, preso por uma corda de manejo. O javali arranca a porteira e é o miniboss da chegada. Depois da luta, os irmãos notam que alguém abriu as outras baias por fora e que pegadas de vários tamanhos acompanham as rodas das carroças. São sinais de evacuação, não de retirada militar.
+**5.1 | O acampamento abandonado.** Só depois do combate os irmãos entram no acampamento. Ao investigar as tendas e o curral, percebem que alguém abriu as outras baias por fora. Pegadas de vários tamanhos acompanham as marcas das rodas das carroças: são sinais de que famílias evacuaram às pressas, não de uma retirada militar. Os irmãos seguem o rastro até o segundo acampamento.
 
 **5.2 | O resgate e a testemunha.** As carroças levam a um segundo acampamento, onde guerreiros orcs protegem famílias deslocadas pela falha. Uma moradora pede ajuda para encontrar o irmão, que ficou para trás tentando soltar os animais. Os irmãos o encontram vivo e o trazem de volta; os guardas abrem passagem e trazem uma maca. Não há luta com o comandante orc. O sobrevivente conta que, antes do clarão, ouviu uma voz em élfico mandando que descesse pela trilha baixa. Não viu quem falou.
 
