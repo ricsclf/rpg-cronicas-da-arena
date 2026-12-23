@@ -12,7 +12,7 @@ Continuidade com o prólogo: na versão atual, a facção fanática eteriana sab
 
 ## Abertura e tutorial
 
-O prólogo da infância permanece. Após saírem do vilarejo, os irmãos encontram dois cães e seu líder, em combate tutorial independente da missão 1. H1 e H2 são ensinadas ali, juntamente com a reação defensiva.
+O prólogo da infância permanece. Após saírem do vilarejo, os irmãos encontram dois cães e seu líder, em combate tutorial independente da missão 1. H1 e H2 são ensinadas ali, juntamente com a reação defensiva. A irmã acompanha o protagonista como companheira automática nos combates do Capítulo 1; os pets assumem essa função a partir do Capítulo 2.
 
 ## Missão 1 — O curandeiro do vilarejo
 
