@@ -1,152 +1,158 @@
 # RPG — Progressão, equipamentos e desbloqueios
 
-Atualizado em 17/12/2026. Este documento consolida as decisões atuais sobre sistemas do **RPG**, não do jogo de cartas. Em caso de divergência de mecânicas com documentos anteriores, prevalece esta versão. Não é um anúncio de implementação.
+Atualizado em 23/12/2026. Documento de design do RPG, não do jogo de cartas; não comprova implementação. Para os encontros, veja [Balanceamento do capítulo 1](balanceamento-capitulo1.md). Esta revisão substitui as regras mecânicas antigas de 17/12; os registros anteriores continuam no histórico Git.
 
-## Ordem de apresentação
+## Progressão e desbloqueios
 
-| Momento | O que acontece |
-| --- | --- |
-| Criação | Personalização de aparência. Escolha inicial entre Guerreiro, Ladino, Arcanista e Sacerdote Solar. |
-| Prólogo / primeiro combate | Depois da abertura de infância, a primeira parte jogável é um combate tutorial com Aldric. A abertura do roteiro apresenta ataque básico na fase 1, H2 e H3 na fase 2 e H4 na fase 3. A antiga fase 4 **não é condição para H5**: vale o nível 2 de classe. |
-| Primeira volta ao vilarejo (Cap. 1) | Depois da fase 2, primeiro contato com NPCs, loja, ferreiro, equipamento e distribuição de atributos. |
-| Rota da Falha (Cap. 1) | Mapa de viagem para seguir a investigação. Cada destino carrega separadamente; viajar faz o tempo passar. Missões principais levam às pistas necessárias; secundárias dão histórias locais e recompensas sem travar a investigação. O capítulo fecha com uma heroína elfa que luta como Sentinela, adaptada para chefe. O duelo não concede automaticamente a classe. |
-| Capítulo 2 | O conflito entre elfos e orcs introduz a reputação racial. |
-| Meio do Capítulo 2 | Ao encontrar os orcs, abre a **Arena de Combate** deles. Duelo é esporte e motivo de orgulho entre os orcs. Os primeiros confrontos são contra bots; depois, a arena libera duelos contra outros jogadores. É o primeiro PvP do RPG. Quantidade de duelos introdutórios e regras de pareamento ainda abertas. |
-| Capítulo 3 | A irmã parte numa missão especial. Jogador e protagonista só descobrem o que houve no fim, pelo ponto de vista do protagonista. Nenhuma mecânica nova foi confirmada como prêmio do capítulo. |
+- Classes iniciais: Paladino (pesada), Arqueiro Real (média), Sacerdote Solar (leve). Cada classe tem 7 habilidades normais e 1 Suprema. As iniciais desbloqueiam habilidades pela história: H1 no início, H2 após os cães, H3 na missão 1, H4 no Guardião do Rio quando anuncia golpe forte, H5 na matilha etérica, H6 nos javalis, H7 no trio élfico, H8 em Kaelith.
+- Ao derrotar Kaelith, no fim do capítulo 1: Arena Orc (bots antes do PvP), Druida (média), Feiticeiro (leve), Caçador (pesada) e troca de classe em combate. A Sentinela fica arquivada, não removida.
+- Classe desbloqueável: maestria 1 a 5 só libera habilidades (1: H1–H4; 2: H5; 3: H6; 4: H7; 5: H8). Maestria não dá atributos. Cosméticos 6 pose, 7 arma visual, 8 mascote, 9 cor rara, 10 conjunto e título. Reputação por povo é separada: 2–9 bônus/cosméticos; 10 pode liberar tradição específica, em aberto para povos cujas classes já são prêmios da campanha.
+- XP de personagem: tutorial e cada missão = 200 XP; exploração de cada mapa = 100 XP por baús. Do nível 1 ao 2: 100 XP; cresce 50 por nível (150, 200, 250, 300, 350...). Acumulado para Lv4 = 450, Lv7 = 1350, Lv8 = 1750. Excedente carrega. Capítulo 1 exige Lv4 no Rio e Lv7 em Kaelith; antes do Rio, tutorial+missão 1 dão 400, portanto é preciso ao menos 50 de exploração. A distribuição dos pontos livres é ensinada após vencer o Bruxo.
+- Vilarejos: exploração segura, baús e NPCs. Estradas entre vilarejos: exploração e monstros. Mapas pequenos e separados, não mundo aberto.
+- Maestria: trilha independente do nível de personagem; valores históricos por atividade (1 comum, 5 chefe, 50 missão, 100 diária; 1000 para nível 10), multiplicadores e relação com XP bruto ainda precisam de alinhamento.
 
-Referências narrativas: [História](../historia.md), [Rota da Falha](capitulo1-rota-da-falha.md). O Capítulo 4 continua em aberto; não é desenvolvido aqui.
+### Troca de classe
+Em batalha não consome ação; CD de 5 turnos; mesma família de armadura. Passivas de ambas as classes equipadas ficam ativas e acumulam, respeitando dia/noite; invocações acompanham a troca. Invocar gasta turno. HP, MP e recargas permanecem; outros efeitos seguem a regra de cair ao trocar. Fora de combate, pode trocar conjunto e família.
 
-## Três progressões independentes
+## Atributos e combate
 
-- **Nível de conta:** a cada subida, +2 em cada um dos sete atributos (END, STR, INT, DEX, WIS, CHA e LUK), mais 3 pontos que o jogador distribui. Os atributos de referência de cada classe orientam a construção, não alteram esse ganho. Sem requisitos numéricos de nível de conta fechados por capítulo.
-- **Nível de classe:** cada classe avança separadamente; não concede atributos. Nível 1: H1–H4; nível 2: H5; nível 3: H6; nível 4: H7; nível 5: Suprema. Os cinco primeiros níveis desbloqueiam **somente habilidades**. Passiva e troca de classe não contam entre as oito habilidades.
-- **Reputação racial:** uma trilha por povo. Níveis 2–9 dão benefícios como bônus de XP, bônus temporário de ATK e cosméticos raciais. A tabela por nível, valores, durações, ganhos de reputação e consequências de apoiar um lado ainda não estão fechados. **Reputação 10 com elfos libera Sentinela; reputação 10 com orcs libera Caçador.** Elevar a reputação não eleva o nível de classe.
+No Lv1, todas as classes têm 100 HP, 10 ATK de cada tipo, 100 MP, 100 VEL, 100% precisão, 5% crítico, 175% dano crítico, 0% esquiva e zero bônus de cura, invocação e QT. Primeiro ganho no Lv2; +2 em todos os sete atributos e +3 pontos livres por nível. Atributos automáticos = 2 × (Lv−1); pontos livres = 3 × (Lv−1). O teto atual é Lv80.
 
-### XP, troca de classe e cosméticos
+| Atributo | Por ponto |
+|---|---|
+| END | +20 HP |
+| STR | +2 ATK físico; +0,1% QT |
+| DEX | +2 ATK perfurante; +0,2 VEL |
+| INT | +2 ATK etérico; +5 MP |
+| WIS | +0,8% cura sobre valor original |
+| CHA | +0,5% dano e HP de invocação (aplicação e tetos a validar) |
+| LUK | +0,25 ponto percentual de crítico; +0,1 p.p. de esquiva |
 
-XP de conta e XP de classe são trilhas separadas; usar uma classe não divide o XP com outra. A tabela de maestria usa 1 ponto por batalha comum, 5 por chefe, 50 por missão e 100 por missão diária de classe (1.000 para o nível 10 de classe). Básicas avançam com multiplicador 2×; desbloqueáveis têm 2× em missões temáticas do povo e diárias. O painel de diárias abre após liberar a primeira classe racial.
+Precisão não é concedida por STR, INT ou DEX. HP = 100 + 20×END; ATK = 10 + 2×atributo ofensivo + equipamento direto; MP = 100 + 5×INT + bônus diretos; VEL = 100 + 0,2×DEX + equipamentos. Dano arredondado para cima. Não há redução genérica de armadura; escudo absorve antes do HP. Curas proporcionais ao ATK usam ataque da classe e multiplicador WIS; escudos e transferência/roubo de vida não recebem WIS. Veneno universal: 25% do ATK de quem aplicou por acúmulo por tick; Druida de dia soma 10 pontos percentuais (35%). Dano periódico e reflexões não criticam. Lentidão reduz 15% da VEL por 3 turnos do afetado.
 
-A troca fora de combate é livre entre classes obtidas. Em batalha, custa uma ação, tem recarga de sete turnos e fica dentro da mesma família (leve: Mago/Padre; média: Ladino/Sentinela; pesada: Guerreiro/Caçador). HP e MP não enchem na troca, recargas persistem, efeitos ativos de classe caem e a Reserva é guardada. O momento de ensinar a troca em combate ainda está em aberto.
-
-Cosméticos começam no nível 6 de classe: pose/emote no 6; arma temática prevista no 7; mascote no 8; cor rara no 9; conjunto de classe e título de maestria no 10. Título inicial, efeito visual e aura continuam sem nível exato, sempre a partir do 6. Tintas ficam numa coleção da conta e podem ser reaplicadas gratuitamente fora de combate, por canal da peça; a estreia desse sistema na campanha não foi definida.
+### Barra de ação, tenacidade e defesa
+- Barras enchem na proporção da VEL; reinicia apenas a barra de quem age. Velocidade maior pode gerar turnos consecutivos. Desempates e contagem exata de duração ainda a validar.
+- Tenacidade: minion fraco 100; forte 300; miniboss 500; chefe de capítulo 1000. Ao zerar a barra, cancela eventual ataque carregado, perde próxima ação e restaura a barra máxima. QT padrão: básico 20, single 100, área 50 por inimigo. Exceções de classes pesadas conforme o kit; QT uma vez por ação por inimigo, não por projétil. Curas, buffs exclusivamente aliados, ataques de invocações, veneno e reflexões: 0 QT. Bônus STR, equipe e passiva do Caçador são aditivos.
+- Ataques fortes de miniboss/boss têm aviso e janela de 2 segundos para reação defensiva: bloqueio completo (Paladino), esquiva (Arqueiro), intangibilidade (Sacerdote); custo 30% MP base, não gasta ação. Kaelith impede essa reação específica no golpe carregado, mas precisão/esquiva normais continuam valendo.
+- Custos de habilidade usam MP base por nível, excluindo pontos livres e equipamento. Emboscada 20%; Suprema 25%; demais custos por habilidade a fechar. Concentrar universal recupera 25% do MP máximo total, ao custo do turno. Não excede MP máximo.
 
 ## Equipamentos
+Nível do item = nível do conteúdo onde obtido, não do personagem no momento do drop. Fator = Lv do item / 80. O fator escala os bônus fixos e os valores sorteados dos subatributos. Raridade determina somente quantidade de subatributos: comum (branco) 0, incomum (verde) 1, raro (azul) 2, épico (roxo) 3, lendário (amarelo) 4.
 
-O **nível do item** define o valor dos atributos fixos. A **raridade** define apenas quantos subatributos a peça sorteia: comum (branca) 0, incomum (verde) 1, rara (azul) 2, épica (roxa) 3, lendária (amarela) 4. Dois itens equivalentes do mesmo nível têm valores fixos iguais em raridades diferentes.
+Referências fixas de nível 80, em atributos diretos:
 
 | Peça | Pesada | Média | Leve |
-| --- | --- | --- | --- |
-| Arma (principal / secundário) | END / STR | DEX / LUK | INT / WIS |
-| Chapéu (cabeça) | Precisão direta | Precisão direta | Precisão direta |
-| Roupa | HP direto | HP direto | HP direto |
-| Luvas | ATK direto da família pesada | ATK direto da família média | ATK direto da família leve |
-| Botas | VEL direta | VEL direta | VEL direta |
+|---|---:|---:|---:|
+| Arma principal (ATK da família) | 120 | 120 | 120 |
+| Arma secundário | 600 HP | 15 p.p. crítico | 300 MP |
+| Roupa | 800 HP | 600 HP | 400 HP |
+| Chapéu | 4 p.p. precisão | 6 p.p. precisão | 6 p.p. precisão |
+| Luva | 80 ATK | 60 ATK | 80 ATK |
+| Bota | 16 VEL | 24 VEL | 24 VEL |
 
-Cada peça de armadura tem um único bônus fixo. A arma mantém ATK próprio e dois atributos fixos. O ATK direto da luva é somado ao ataque, não convertido em STR, DEX ou INT. Os subatributos sorteados também dão bônus diretos (por exemplo HP, ATK, Precisão, Crítico, Esquiva, MP e VEL), sem acrescentar atributos primários. Os valores definitivos por nível, a faixa de VEL sorteada e o valor das botas não estão fechados. **+100 VEL nas botas** foi premissa de teste, não valor confirmado.
+Subatributos diretos: sorteia 8–12 pontos por atributo, média 10, sem repetir o mesmo subatributo na peça. Pode repetir o atributo fixo da peça. ATK deve corresponder à família; não sorteia STR, DEX, INT etc. Proporções de referência de orçamento por ponto (no Lv80): 20 HP; 2 ATK; 0,8 VEL; 10 MP; 0,8% cura; 0,5 p.p. crítico; 0,2 p.p. esquiva; 0,2 p.p. precisão; 1% dano/HP de invocação; 0,4% QT. Escalar pelo nível. Lv4/80=5%; Lv6/80=7,5%. Bônus aditivos em porcentagens: 120% precisão +20% = 140%, não 144%.
+Após o Guardião do Rio, aldeões entregam set comum Lv4; exploração antes de Kaelith dá set incomum Lv6. Armadura pesada sustenta/controle; média single, veneno e evasão; leve cura e área. Todos os pesos devem ter algum nível de autocura.
 
-Na apresentação do item, um bônus aditivo aparece como **Precisão +20%**. Quem tem 120% e equipa esse item passa a 140%, não 144%. Comparar classes com o mesmo nível de chapéu e os mesmos sorteios iguala a Precisão bruta; os sets de exemplo podem divergir porque o sorteio de cada um é diferente.
-
-## Referência de combate e atributos
-
-| Atributo | Efeito por ponto |
-| --- | --- |
-| END | +20 HP |
-| STR | +2 ATK físico |
-| INT | +2 ATK etérico |
-| DEX | +1,5 ATK perfurante e +0,2 VEL (5 DEX = 1 VEL) |
-| WIS | +5 MP (Reserva de Éter) e +0,4% de cura |
-| CHA | +0,5% de dano e HP de invocações (legado/futuro) |
-| LUK | +0,25 ponto percentual de crítico e +0,1 de esquiva |
-
-**STR, INT e DEX não dão Precisão.** Todas as classes começam com 100% de Precisão; bônus fixos e sorteados dos equipamentos somam à base. Precisão bruta pode passar de 100%; a chance de acerto é limitada depois de esquiva e penalidades. DEX, botas e subatributos são as fontes de VEL. LUK não dá VEL.
-
-ATK = ATK próprio da arma + ATK direto do equipamento + bônus do atributo usado pela habilidade. Dano crítico é 175%; não há redução genérica por armadura. Escudo absorve dano antes do HP.
-
-### Barra de turnos por Velocidade
-
-Cada combatente começa com a barra vazia. As barras enchem na proporção da VEL. Ao completar a barra, o combatente executa uma ação e reinicia só a própria barra. Os demais mantêm o progresso. Com **100 contra 60 VEL**, a ordem inicial é **mais rápido → mais lento → mais rápido → mais rápido → mais lento**. Ações consecutivas não apagam o progresso do inimigo. O desempate para barras que completam juntas e a contagem da duração de efeitos continuam em aberto.
-
-### Balanceamento: resultados de teste, não regras
-
-Metas iniciais entre sets comparáveis: **4–5 rodadas** para DPS de alvo único, **cerca de 7** para DPS em área e **cerca de 12** para defensor × suporte. Com ordem dinâmica, é útil medir também o tempo da barra e o número de ações de cada lado. Teto de teste no PvP: dano direto limitado a 45% do HP máximo do alvo por ação, sem aplicar esse teto ao PvE.
-
-A bancada usou nível 100, sets lendários com subatributos de exemplo por classe, dia/noite fixos, rotações predefinidas, acertos/críticos sorteados e 2.000 simulações por confronto em cada período. Não usou bônus sorteado de VEL nem custos de habilidades ainda indefinidos. Os resultados abaixo pertencem à hipótese **+100 VEL nas botas e 1 VEL por DEX**, não à regra vigente de 0,2. Nesse cenário, Ladino teve 595 VEL, Sentinela 465 e as outras classes 298. O modelo não equivale a partidas reais nem mede a taxa de vitória do jogo.
-
-| Duelo | Maior taxa de vitória de dia | Maior taxa de vitória à noite |
-| --- | --- | --- |
-| Guerreiro × Ladino | Ladino ≈100% | Ladino ≈100% |
-| Guerreiro × Arcanista | Arcanista 79% (6% empates) | Arcanista 80% (5% empates) |
-| Guerreiro × Sacerdote Solar | Sacerdote Solar ≈100% | Sacerdote Solar ≈100% |
-| Guerreiro × Sentinela | Sentinela ≈100% | Sentinela ≈100% |
-| Guerreiro × Caçador | Caçador 56% (7% empates) | Caçador 98% |
-| Ladino × Arcanista | Ladino ≈100% | Ladino ≈100% |
-| Ladino × Sacerdote Solar | Ladino ≈100% | Ladino ≈100% |
-| Ladino × Sentinela | Ladino ≈100% | Ladino ≈100% |
-| Ladino × Caçador | Ladino ≈100% | Ladino ≈100% |
-| Arcanista × Sacerdote Solar | Sacerdote Solar ≈100% | Sacerdote Solar ≈100% |
-| Arcanista × Sentinela | Arcanista 75% | Arcanista 99% |
-| Arcanista × Caçador | Arcanista 70% | Caçador 67% |
-| Sacerdote Solar × Sentinela | Sacerdote Solar ≈100% | Sacerdote Solar ≈100% |
-| Sacerdote Solar × Caçador | Sacerdote Solar ≈100% | Sacerdote Solar 99% |
-| Sentinela × Caçador | Caçador 53% | Caçador 84% |
-
-Com VEL igualada, Sacerdote Solar e Arcanista voltaram a levar vantagem contra o Ladino. Na análise de sensibilidade com 0,25 VEL por DEX, o Sacerdote voltou a ter vantagem de dia, mas o Ladino ainda dominou os outros quatro confrontos. A conversão confirmada de 0,2 ainda precisa de nova rodada de testes. Não usar os prazos e resultados antigos da planilha como resultados da regra atual.
+## Dungeons (design)
+- Primeira abre no capítulo 3 (~Lv20), loot Lv20; nova dificuldade a cada 10 níveis até 80, nível do loot segue o da dungeon.
+- Quatro jogadores, idealmente DPS single, DPS área, tank e healer. Três fases contínuas sem recuperação de HP: 4 minions médios, miniboss forte, boss final com invocações de minions. Mecânicas cíclicas favorecem troca. Fúria inicia na rodada 15 (primeiro bônus exato a definir), 20 +50%, 25 +150%, 30 +1000%.
+- Loot individual, independente: 3 equipamentos 80%, 4 equipamentos 20%; moedas e outros itens a definir. No Lv80 raro 20%, épico 60%, lendário 20%. Final da campanha dá set épico completo Lv80; normal balanceado para ele. Pesadelo só no Lv80 e para full lendário: primeiro item aleatório é garantidamente lendário; 2º, 3º e possível 4º usam as mesmas probabilidades do normal.
+- Monetização confirmada: cosméticos; sem venda de energia extra. Propostas de gacha de classes, evolução moderada de classes e passivas de 4 peças lendárias aguardam confirmação de PV; não são regras finais.
 
 ## Classes e habilidades vigentes
+A seguir, transcrição da ficha atual da planilha em 23/12. Prioridade da classe não altera os ganhos de atributos por nível. Parâmetros ausentes não foram preenchidos por suposição.
 
-### Guerreiro — Tank
+### Paladino — Defensor
 
-**Passiva:** Reflete 2% do HPmáximo ao sofrer dano direto(máx de 50% ATK) , inclusive no escudo. Uma vez por ação inimiga. Não reflete reflexões.
+Defesa de linha de frente: escudo, reflexão e provocação.
 
-- **H1:** 100% do ATK físico (STR)
-- **H2:** Escudo de 10% do HP máximo. · Recarga de 4 turnos
-- **H3:** 50% físico e atordoa o alvo por 1 turno. · Recarga de 5 turnos
-- **H4:** Golpe Sísmico · Causa 60% do ATK em dano a todos os inimigos e reduz a precisão deles em 20 p.p. por 2 turnos. · Recarga de 4 turnos
-- **H5:** Espinhos de Aço · A reflexão passa de 2% para 5% do HP máximo por 3 turnos (máximo 100% do ATK). · Recarga de 6 turnos
-- **H6:** Ruptura · Remove o escudo do alvo e depois causa 160% de dano. · Recarga de 5 turnos
-- **H7:** Ira do Colosso · Causa a um alvo dano igual a 10% do HP máximo do Guerreiro, até 150% do ATK. · Recarga de 8 turnos
-- **Suprema:** Sacrifício · Paga 25% do HP máximo para causar esse valor em cada inimigo, até 250% do ATK por inimigo. Se houver apenas 1 inimigo, esse dano será aumentado em 100% (indo até 350% do ATK). Requer mais de 25% de HP. · Recarga de 5 turnos
+**Passiva:** Ao receber dano direto, reflete dano igual a 5% do próprio HP máximo, mesmo se o escudo absorver o golpe. Limite de 50% do ATK e uma reflexão por ação inimiga. Não reflete reflexões.
 
-### Ladino — DPS alvo único
+- **H1:** Golpe Básico · Causa 100% do ATK físico a um inimigo. · QT: 20.
+- **H2:** Escudo · Cria um escudo de 25% do próprio HP máximo. · Recarga: 4 turnos. · QT: 0.
+- **H3:** Golpe Pesado · Causa 150% do ATK físico a um inimigo e aplica Lentidão por 3 turnos do alvo. · Recarga: 5 turnos. · QT: 50.
+- **H4:** Golpe Sísmico · Causa 60% do ATK físico a todos os inimigos e reduz a Precisão deles em 40 pontos percentuais por 2 turnos. · Recarga: 4 turnos. · QT: 50 por inimigo afetado.
+- **H5:** Espinhos de Aço · Por 3 turnos, a reflexão sobe para 10% do próprio HP máximo, limitada a 160% do ATK por reflexão. · Recarga: 6 turnos. · QT: 0.
+- **H6:** Provocação · Provoca todos os inimigos. se houver apenas o paladino em campo, também reduz o dano causado em 20% · QT: 100 por inimigo afetado.
+- **H7:** Ira do Colosso · Causa a um inimigo dano igual a 20% do HP máximo do Paladino, até 250% do ATK físico. · Recarga: 8 turnos. · QT: 100.
+- **H8 (Suprema):** consome 25% do HP maximo pra provocar todos os inimigos por 1 turno e reduzir o dano tomado em 50% por 2 turnos. · QT: 100 por inimigo afetado.
 
-**Passiva:** Cada ataque consecutivo ao mesmo alvo aumenta o próximo dano contra ele em 5%, até 20%. Um acúmulo por ação. Suporte preserva a sequência. Trocar o alvo principal reinicia.
+### Arqueiro Real — Ofensivo (alvo único)
 
-- **H1:** 100% do ATK perfurante (DEX)
-- **H2:** Duas flechas de 60% perfurante no mesmo alvo. · Recarga de 2 turnos
-- **H3:** Flecha Envenenada · Causa 80% de dano e aplica veneno de 35% do ATK por turno durante 3 turnos. · Recarga de 4 turnos
-- **H4:** Cortina de Fumaça · Reduz a precisão de todos os inimigos em 40 p.p. por 2 turnos. · Recarga de 5 turnos
-- **H5:** Emboscada · Causa 180% de dano a um alvo ou 240% se estiver envenenado. · Recarga de 4 turnos
-- **H6:** Instinto Assassino · Aumenta a chance de crítico em 50 p.p. por 2 turnos. · Recarga de 5 turnos
-- **H7:** Chuva de Flechas · Causa 100% de dano a todos os inimigos. · Recarga de 4 turnos
-- **Suprema:** Sentença das Sombras · Causa 300% de dano a um alvo. Com a passiva no máximo, ganha 50 p.p. de chance de crítico nesta ação. · Recarga de 8 turnos
+Dano concentrado em inimigos envenenados.
 
-### Mago — DPS em área
+**Passiva:** Causa 10% a mais de dano ao inimigo por acúmulo de veneno que ele tiver, até +40%.
 
-**Passiva:** Converte 5% do dano direto efetivo em escudo. Acumula até 25% do HP máximo.
+- **H1:** Disparo Básico · Causa 100% do ATK perfurante a um inimigo. · QT: 20.
+- **H2:** Disparo Duplo · Dispara duas flechas no mesmo inimigo. Cada uma causa 60% do ATK perfurante e aplica 1 acúmulo de veneno. · Recarga: 2 turnos. · QT: 100.
+- **H3:** Flecha Envenenada · Causa 100% do ATK perfurante e aplica 1 acúmulo de veneno por 3 turnos. · Recarga: 4 turnos. · QT: 100.
+- **H4:** Cortina de Fumaça · Reduz a Precisão de todos os inimigos em 50 pontos percentuais por 3 turnos. · Recarga: 5 turnos. · QT: 50 por inimigo afetado.
+- **H5:** Emboscada · Causa 240% do ATK perfurante a um inimigo, mesmo sem veneno. Se o alvo estiver envenenado, consome todas as pilhas e aplica de uma vez o dano dos ticks restantes. · Custo: 20% do MP base do nível, arredondado para cima. · Recarga: 4 turnos. · QT: 100.
+- **H6:** Instinto Assassino · Aumenta a própria chance de crítico em 50 pontos percentuais por 4 turnos. · Recarga: 5 turnos. · QT: 0.
+- **H7:** Chuva de Flechas · Causa 100% do ATK perfurante a todos os inimigos e aplica 1 acúmulo de veneno em cada um. · Recarga: 4 turnos. · QT: 50 por inimigo afetado.
+- **H8 (Suprema):** ★ Sentença das Sombras · Causa 250% do ATK perfurante a um inimigo. Se ele estiver envenenado, o multiplicador passa para 350%. · Recarga: 8 turnos. · QT: 100.
 
-- **H1:** 100% do ATK mágico (INT)
-- **H2:** 150% mágico em um alvo. · Recarga de 2 turnos
-- **H3:** 70% mágico em área. · Recarga de 2 turnos
-- **H4:** 40% mágico em área e queimadura de 20% do ATK mágico por turno durante 2 turnos. · Recarga de 3 turnos
-- **H5:** Prisão Glacial · Causa 100% de dano a um alvo e o congela por 1 turno. · Recarga de 5 turnos
-- **H6:** Escudo de Pedra · Reduz o dano que o Mago recebe em 25% por 3 turnos. · Recarga de 6 turnos
-- **H7:** Lâminas de Vento · Causa 110% de dano mágico em todos os inimigos e prolonga queimaduras existentes em 2 turnos. · Recarga de 5 turnos
-- **Suprema:** Cataclismo · Causa 175% de dano a todos os inimigos (250% se houver um único inimigo) e aplica queimadura de 25% por 2 turnos. · Recarga de 8 turnos
+### Sacerdote Solar — Suporte
 
-### Padre — Suporte
+Cura e técnicas etéricas intensificadas pelo sol
 
-**Passiva:** durante o dia suas magias e curas são 30% mais poderosas
+**Passiva:** Bênção Solar · De dia, aumenta em 30% a potência das técnicas etéricas e curas do Sacerdote Solar.
 
-- **H1:** 100% do ATK mágico (INT)
-- **H2:** Restaura 20% do HP máximo de um aliado, até 30% após WIS. · Recarga de 4 turnos
-- **H3:** Julgamento Solar · 80% de dano mágico (INT) em área. · Recarga de 3 turnos
-- **H4:** Graça Compartilhada · Cura a si mesmo e um aliado em 20% da vida máxima de cada um. · Recarga de 5 turnos
-- **H5:** Correntes de Luz · Causa 70% de dano mágico a todos os inimigos e reduz o dano causado por eles em 20% por 2 turnos. · Recarga de 4 turnos
-- **H6:** Barreira da Fé · Barreira de 8% da vida máxima em todos os aliados. Ao quebrar, causa 50% de dano mágico (INT) ao atacante. · Recarga de 6 turnos
-- **H7:** Luz Punitiva · 120% de dano mágico (INT) em um alvo. · Recarga de 2 turnos
-- **Suprema:** Anjo da Guarda · Invoca um anjo da guarda que ataca todo turno com 50% do ATK do Padre e absorve 50% do dano que o Padre sofreria: cada 1 de MP drenado absorve 3 de dano, e o Padre recebe os outros 50% normalmente. O MP do Padre é a vida do anjo: curas no Padre também restauram o anjo pelo valor total da cura (convertido na mesma proporção), então cura em área cura os dois. Sem MP, o anjo desaparece e o Padre volta a receber todo o dano. Invocar consome o turno; dispensar o anjo não consome. · Recarga de 6 turnos
+- **H1:** Luz Básica · Causa 100% do ATK etérico a um inimigo. · QT: 20.
+- **H2:** Raio de Luz · Causa 120% do ATK etérico a um inimigo. · QT: 100.
+- **H3:** Julgamento Solar · Causa 80% do ATK etérico a todos os inimigos. · Recarga: 3 turnos. · QT: 50 por inimigo afetado.
+- **H4:** Graça Compartilhada · Cura o Sacerdote e um aliado em 20% do HP máximo de cada um. · Recarga: 5 turnos. · QT: 0.
+- **H5:** Correntes de Luz · Causa 70% do ATK etérico a todos os inimigos e reduz em 20% o dano que causam por 2 turnos. · Recarga: 4 turnos. · QT: 50 por inimigo afetado.
+- **H6:** Barreira da Fé · Protege todos os aliados com um escudo de 8% do HP máximo de cada alvo. Quando o escudo quebra, causa 50% do ATK etérico ao atacante. · Recarga: 6 turnos. · QT: 0.
+- **H7:** Luz Punitiva · Dispara uma luz que ricocheteia 8 vezes entre os alvos, causando 20% do ATK etérico por acerto. · Recarga: 2 turnos. · QT: 50 por inimigo afetado.
+- **H8 (Suprema):** ★ Guardião da Aurora · Invoca um Guardião que ataca a cada turno com 50% do ATK do Sacerdote. Desvia 50% do dano que o Sacerdote receberia e gasta 1 MP a cada 4 de dano absorvido. Curas no Sacerdote também restauram o Guardião na mesma proporção; cura em área pode curar ambos. O Guardião desaparece quando o MP acaba. Invocar gasta o turno; dispensar não. · Recarga: 6 turnos. · QT: 0.
 
-### Sentinela — DPS em área
+### Feiticeiro — Ofensivo em área
+
+Armadura leve · dano etérico explosivo em área, elementais e cura secundária.
+
+**Passiva:** Afinidade Elemental · De dia, os elementais duram 1 rodada a mais. À noite, a duração é normal.
+
+- **H1:** Descarga Etérica · Causa 100% do ATK etérico a um inimigo. · Sem recarga. · QT: 20.
+- **H2:** Explosão Etérica · Causa 100% do ATK etérico a todos os inimigos. · Recarga: 3 turnos. · QT: 50 por inimigo afetado.
+- **H3:** Elemental de Fogo · Invoca por 3 turnos um elemental que causa 30% do ATK etérico a todos os inimigos a cada ataque. · Recarga: 5 turnos. · QT: 0.
+- **H4:** Elemental de Água · Invoca por 3 turnos um elemental que cura o aliado com menos HP em 40% do ATK etérico a cada ação. · Recarga: 5 turnos. · QT: 0.
+- **H5:** Elemental de Vento · Invoca por 3 turnos um elemental que dispara 5 projéteis de 10% do ATK etérico a cada ataque, distribuídos entre os inimigos, podendo repetir alvos. · Recarga: 5 turnos. · QT: 0.
+- **H6:** Chuva de Éter · Causa 70% do ATK etérico a todos os inimigos e cura todos os aliados em 30% do ATK etérico. · Recarga: 5 turnos. · QT: 50 por inimigo afetado.
+- **H7:** Convergência Elemental · Causa 140% do ATK etérico a todos os inimigos. · Recarga: 5 turnos. · QT: 50 por inimigo afetado.
+- **H8 (Suprema):** ★ Cataclismo · Causa 200% do ATK etérico a todos os inimigos. Não recebe bônus contra alvo único. · Recarga: 8 turnos. · QT: 50 por inimigo afetado.
+
+### Druida — Suporte híbrido
+
+Armadura média · suporte por invocações, veneno e cura.
+
+**Passiva:** Veneno Potente · Somente de dia, o veneno recebe +10 pontos percentuais de dano por acúmulo: de 25% para 35% do ATK de quem aplicou. À noite, fica em 25%.
+
+- **H1:** Espinho · Ataque básico contra um inimigo. · QT: 20.
+- **H2:** Espírito da Mata · Invoca um espírito por 3 rodadas. A cada ataque, causa 20% do ATK em um inimigo e aplica 1 acúmulo de veneno. · QT: 0.
+- **H3:** Seiva Vital · Cura um aliado imediatamente e volta a curá-lo nas próximas 2 ações dele. · QT: 0.
+- **H4:** Presa Venenosa · Aplica 3 acúmulos de veneno a um inimigo. · QT: 100.
+- **H5:** Casca Protetora · Invoca um protetor com 35% do HP máximo do Druida por 3 turnos. O protetor só provoca, não ataca e pode receber cura. · QT: 0.
+- **H6:** Espírito Permanente · Invoca um espírito que dura até o fim da batalha, não pode ser removido e causa 20% do ATK por ataque, mas enquanto esse espirito estiver em campo, nenhum outro espirito pode ser jogado. · QT: 0.
+- **H7:** Raízes Restauradoras · Cura e purifica o alvo. Também pode ser usada para curar um espírito. · QT: 0.
+- **H8 (Suprema):** ★ Raízes Venenosas · Impede que todos os inimigos ataquem, mas eles ainda podem usar buffs, debuffs e invocações. Aplica 2 acúmulos de veneno em cada inimigo, ou 5 se houver apenas um. · QT: 50 por inimigo afetado.
+
+### Caçador — Defensor (controle e autocura)
+
+Armadura pesada · controle de área, provocação, redução de dano e autocura.
+
+**Passiva:** Instinto de Caça · De dia, aumenta em 50% a QT do personagem; à noite, sem bônus. A passiva também funciona com a outra classe equipada ativa.
+
+- **H1:** Golpe de Caça · Causa 100% do ATK físico a um inimigo. · Sem recarga. · QT: 20.
+- **H2:** Armadilha de Espinhos · Causa 40% do ATK físico a todos os inimigos e aplica Lentidão por 3 turnos. · Recarga: 4 turnos. · QT: 50 por inimigo afetado.
+- **H3:** Marcar Presa · Reduz em 20% o dano causado pelo alvo durante 3 turnos. · Recarga: 4 turnos. · QT: 50.
+- **H4:** Rede de Caça · Impede que todos os inimigos ataquem por 1 turno. Ainda podem usar buffs, debuffs e invocações. · Recarga: 6 turnos. · QT: 50 por inimigo afetado.
+- **H5:** Instinto de Sobrevivência · Recupera 7% do próprio HP máximo por turno durante 3 turnos. · Recarga: 5 turnos. · QT: 0.
+- **H6:** Rugido Intimidador · Provoca todos os inimigos por 2 turnos. Se o Caçador for o único aliado vivo em campo, também reduz em 20% o dano causado pelos inimigos provocados durante esse período · Recarga: 5 turnos. · QT: 100 por inimigo afetado.
+- **H7:** Bomba de Fumaça · Reduz a Precisão de todos os inimigos em 40 pontos percentuais durante 2 turnos. · Recarga: 5 turnos. · QT: 50 por inimigo afetado.
+- **H8 (Suprema):** ★ Domínio do Predador · Atordoa todos os inimigos por 1 turno e recupera 25% do próprio HP máximo. · Recarga: 8 turnos. · QT: 100 por inimigo afetado.
+
+### Sentinela — arquivo histórico (não jogável)
 
 **Passiva:** Começa com 0. No início do turno recebe 2 de dia ou 1 à noite, até 10. Com 10, pode gastar tudo ao atacar para dobrar o dano direto dessa ação, inclusive em área.
 
@@ -159,18 +165,7 @@ Com VEL igualada, Sacerdote Solar e Arcanista voltaram a levar vantagem contra o
 - **H7:** Veneno em Área · Aplica uma dose de veneno em todos os inimigos por 3 rodadas. Cada dose causa 25% do ATK perfurante por rodada. · Recarga de 4 turnos
 - **Suprema:** Flecha do Zênite · 250% perfurante no alvo e 125% nos demais. Reserva dobra cada parcela uma vez. · Recarga de 8 turnos
 
-### Caçador — DPS alvo único
 
-**Passiva:** Instinto Noturno De dia, dano normal. À noite, +20% de dano físico direto e cura de 10% do HP retirado por esse dano, até 4% do HP máximo por ação.
-
-- **H1:** Golpe de Caça · 100% do ATK físico (STR). Sem recarga.
-- **H2:** Bote · 120% físico em um alvo. · Recarga de 2 turnos
-- **H3:** Marcar Presa · 100% físico em um alvo. Se acertar, marca-o pelos próximos 3 turnos do Caçador. Até uma presa por Caçador. · Recarga de 4 turnos
-- **H4:** Ferida Aberta · 90% físico e sangramento de 25% do ATK físico base por turno durante 3 turnos. · Recarga de 4 turnos
-- **H5:** Rasgar · 135% físico. Consome o sangramento de Ferida Aberta para causar 190% em vez de 135%. · Recarga de 4 turnos
-- **H6:** Perseguição · 150% físico em um alvo ou 185% contra a presa marcada. Preserva a marca. · Recarga de 5 turnos
-- **H7:** Varredura · 95% físico em todos os inimigos. A presa marcada recebe 130% no total. · Recarga de 4 turnos
-- **Suprema:** Fim da Caçada · 210% físico em um alvo. Ao acertar a presa marcada, consome a marca e causa 240% no total, antes do bônus noturno. · Recarga de 8 turnos
 
 ## Prólogo ilustrado — revisão de roteiro (quadros 01.01–02.04)
 
@@ -181,3 +176,4 @@ A versão ilustrada anterior é preservada. Esta revisão é texto de produção
 - **01.06–01.08:** o menino tropeça e se machuca. A irmã o ajuda e o leva para casa. A mãe cuida do ferimento e dá uma bronca na filha, mas ele a defende: “Ela ficou. Eu que corri demais. Foi ela que me trouxe pra casa.”
 - **02.01–02.03:** no fim da tarde, o pai chega e pergunta sobre o ferimento. O menino diz que nem dói e que vai aguentar coisa pior quando lutar pelo reino. O pai percebe que ele está apertando sua mão. O menino afrouxa os dedos; o pai aperta de volta: “Pode apertar. Não precisa provar nada pra mim.”
 - **02.04:** pai e filho trocam duas batidas à mesa, sem música por cima. Depois do ataque, o gesto do menino volta sem resposta.
+
