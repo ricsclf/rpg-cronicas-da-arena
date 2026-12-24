@@ -66,9 +66,11 @@ pessoas de novo.
 
 Rival do protagonista e **miniboss antes do boss Aldric**. Não é sobrevivente
 do massacre: é de outro vilarejo, mora na capital e foi treinado desde
-sempre como prodígio pela capital (Paladino). Durante as missões é só
-falado, como "o melhor guerreiro da geração"; aparece em pessoa quando o
-protagonista está investigando em Solária.
+sempre como prodígio pela capital (Paladino). É o **líder do esquadrão que
+fez Tomás, Lina e Rui ficarem conhecidos pela missão do vilarejo**. O
+protagonista o reencontra com os amigos na capital: os dois se conhecem em
+pessoa pela primeira vez ali, embora ambos já tenham ouvido falar um do
+outro. Caio é sempre cordial, respeitado e admirado por todos.
 
 ## Capítulo 1 — A Rota da Falha
 
@@ -83,38 +85,107 @@ Kaelith está em aberto.
 
 Decisão de Ricardo: os antigos Capítulos 2 e 3 são um capítulo só, com
 **Aldric como boss final**. Não há cenas de injustiça do protagonista neste
-capítulo. Os pets assumem o papel de companheiro automático no lugar da
-irmã.
+capítulo. **Pets só depois do Capítulo 3** — eles não substituem a irmã no
+Capítulo 2. O protagonista joga solo nas fases iniciais; a irmã voltar a
+acompanhá-lo como companheira automática depois do reencontro, como no
+Capítulo 1, é desenho em discussão, não decisão fechada.
 
-1. **Retorno a Solária:** o protagonista volta com o relatório de Kaelith e
-   cobra os reforços não enviados. A irmã recebe uma missão especial e parte
-   sozinha; protagonista e jogador não sabem objetivo nem destino. Sem cenas
-   paralelas ou controle da irmã antes da revelação.
-2. **Comboio e caixote lacrado:** escolta de uma remessa de Solária;
-   invasores ignoram as provisões e levam só um caixote lacrado.
-3. **Posto desativado:** o lacre liga o caixote a éter estabilizado destinado
-   a um posto oficialmente desativado; investigação breve, com exploração e
-   batalhas.
-4. **Abrigos:** parte da carga sustenta um abrigo de vítimas transformadas
-   pelas falhas; defender e abastecer os abrigos.
-5. **Reencontro com a irmã (ponto médio do capítulo):** ele a reconhece pela
-   voz antes de ver os sinais da Eterogênese. Ela conta a missão nas Terras
-   Etéreas. É aqui que ele reconhece nela os sinais do curandeiro e a conta
-   do arrependimento fecha.
-6. **Investigação do encobrimento:** como a Coroa encobre a mineração de
-   éter e a transformação de pessoas. Primeira aparição de Caio em pessoa;
-   reencontro com os 3 amigos, agora ajudantes oficiais do Aldric, e a
-   revelação da sabotagem (momento exato em aberto).
-7. **Defesa do vilarejo eteriano (final):** as constantes falhas causadas
-   pela sabotagem da Kaelith criaram vilarejos eterianos nas redondezas —
-   moradores transformados, vítimas, não invasores. Aldric é enviado para
-   **capturar os eterianos para serem estudados em nome do reino**, e o
-   protagonista o impede, defendendo o vilarejo que o esquadrão salvou.
-   Dungeon invertida de defesa: os 3 amigos como encontros médios, Caio
-   como miniboss e **Aldric como boss final**. A quebra roteirizada mora
-   neste capítulo.
+**Linha do tempo das missões (decisão de Ricardo):** a missão da irmã foi
+ordenada **antes** da do protagonista. Ela foi à região dos eterianos
+investigar, foi afetada pelo éter, começou a transformação e parou no
+orfanato/abrigo, cuidada pela rede do Silas e depois cuidando das crianças.
+Quando o protagonista é mandado investigar, a missão dele já é sobre
+**roubo de éter das cargas**. Ele **não desconfia que a irmã morreu**; para
+ele, ela está em missão especial. **Não há pista ligando Silas à irmã antes
+do reencontro — surpresa total.** O protagonista também não sabe o que é
+transformação até a irmã contar; para ele, os eterianos fracos eram apenas
+pessoas doentes.
+
+### Fases do Capítulo 2 (decisões de Ricardo, 24/12/2026)
+
+1. **Retorno a Solária:** apenas diálogos e cutscenes, **sem
+   enfrentamento**. Ele cobra os reforços não enviados, recebe
+   burocracia/silêncio e recebe a missão de investigar o roubo de éter das
+   cargas. Sem cenas paralelas ou controle da irmã antes da revelação.
+2. **O comboio:** enfrenta capangas e um miniboss no final e vence — e só
+   depois descobre que **um caixote foi roubado** no meio da confusão.
+3. **A investigação:** o manifesto é falso (caixote registrado como
+   comida/ferramentas, mas com lacre padrão de carga selada militar); o
+   registro de lacres no posto de fronteira mostra éter estabilizado
+   destinado a um posto oficialmente desativado. Tom investigativo enxuto:
+   apenas **uma luta contra minions no caminho** e **um miniboss no posto
+   desativado**. O miniboss é **Silas**, ex-guarda desertor mais velho que
+   desvia éter para os abrigos; companheiro e mentor da irmã na fase de
+   virada dela, a quem explica tudo que sabe sobre o reino. Silas **não
+   desconfia que o protagonista é irmão dela**. Derrotado, recusa-se a
+   falar; o protagonista manda prendê-lo e o escolta até o vilarejo mais
+   próximo, levando o caixote para devolver a um guarda. No caminho,
+   eterianos fracos no início da transformação, desesperados pelo éter,
+   atacam; o protagonista os derrota e se pergunta por que foi atacado por
+   pessoas tão fracas — parecia desespero, não vilania. Silas implora que
+   poupe as vidas deles e diz que no caixote tem **"a salvação de algumas
+   pessoas"**. O protagonista abre o caixote e encontra um **cristal de
+   éter pronto para ser usado**. Pergunta a Silas, que explica a versão
+   dele **sem mencionar a irmã e sem explicar transformação**: são só
+   pessoas doentes que precisam do cristal para viver, e o reino o esconde
+   em vez de entregá-lo. O protagonista desconfia, enterra o caixote em
+   lugar seguro e vai com Silas até o local que ele disse que salvaria as
+   pessoas: o orfanato.
+
+   Motivos que o protagonista já tem para desconfiar do reino até aqui:
+   reforços nunca enviados e o silêncio de Solária; Kaelith/sabotagem
+   tratada como acidente; a missão secreta da irmã; manifesto falso com
+   lacre militar; éter destinado a posto desativado; Silas, desertor,
+   implorando pelos eterianos; o ataque desesperado de gente fraca; e a
+   frase "a salvação de algumas pessoas".
+4. **O orfanato:** crianças doentes/transformadas escondidas da Coroa,
+   Silas conhecido ali, e a **irmã no início da transformação cuidando
+   delas — surpresa total, sem pista anterior**. Ela conta a verdade sobre
+   a transformação ali mesmo; ele reconhece os sinais do curandeiro da
+   Missão 1 do Capítulo 1, e o arrependimento fecha aqui. Depois, os dois
+   vão desenterrar o caixote escondido e encontram **3 guardas e o chefe da
+   guarda do vilarejo mais próximo**: os eterianos derrotados, fugindo,
+   foram vistos por um habitante, que se escondeu, viu o protagonista
+   enterrando o caixote e relatou aos guardas. O protagonista tenta
+   convencê-los a cooperar; os guardas não escutam e forçam a luta. Ele
+   vence sem ser reconhecido: os guardas do vilarejo não o conheciam e ele
+   não estava trajado de guarda nessa missão de investigação. O cristal
+   chega ao orfanato.
+5. **A capital:** investigação por dentro — ninguém sabe que o "cúmplice do
+   desertor" é ele. Reencontro com Tomás, Lina e Rui na capital, junto ao
+   Caio, líder do esquadrão deles. Protagonista e Caio se conhecem pela
+   primeira vez ali, ambos já tendo ouvido falar do outro. Aldric elogia
+   muito o protagonista; surge uma rivalidade natural entre os dois durante
+   a conversa e eles marcam um **duelo amigável com plateia**. Caio é o
+   miniboss desse duelo, mas ninguém morre ou é preso. O duelo termina em
+   **empate**, com respeito mútuo e espírito de amizade: Caio, sempre
+   cordial, respeitado e admirado por todos, passa a ser admirado também
+   pelo protagonista; Caio passa a admirar o protagonista.
+6. **A sala do Aldric (missão mais investigativa):** ele investiga a sala
+   do Aldric e descobre a prova que faltava — o reino já sabia há muito
+   tempo o que são os eterianos e como descobriu (**estudos antiéticos em
+   capturados**), e o Aldric já sabia (os documentos estavam na sala dele).
+   Justificativa do reino fechada por Ricardo: querem **estabilizar o éter
+   no corpo humano como os eterianos**, para sair das barreiras sem serem
+   prejudicados (sobrevivência/expansão) **e** pela vantagem militar/de
+   poder — operar, minerar e lutar fora da barreira, cristal estabilizado
+   como recurso estratégico, corrida com outras potências e medo de nova
+   sabotagem. Aí ele descobre que o vilarejo com a irmã vai ser
+   "investigado" (captura oficial) e parte para lá **sem se despedir**. Ele
+   **não sabe que o Aldric em pessoa vai** — pensa que são apenas guardas
+   normais. Aldric sabe que o chefe da guarda foi derrotado por alguém e
+   resolve ir pessoalmente, levando o esquadrão do Caio. Aldric também não
+   sabe que o desconhecido é o protagonista.
+7. **Missão final — defesa do vilarejo eteriano:** o vilarejo que o
+   esquadrão salvou e ficou conhecido por salvar, agora transformado.
+   Dungeon invertida de defesa: Tomás, Lina e Rui como encontros médios,
+   **Caio como miniboss** — o amigo do duelo empatado, agora de verdade — e
+   **Aldric como boss final**. Os amigos revelam que o massacre foi
+   sabotagem eteriana (aprenderam quando o Aldric contou a eles; momento
+   exato ainda em aberto). Resultado do confronto e destino dos amigos e
+   de Caio seguem em aberto.
 8. **Gancho final:** o capítulo principal do jogo, o **arco dos eterianos**
-   (roteiro em aberto).
+   (roteiro em aberto). Pets só entram depois do Capítulo 3.
 
 ## Física do éter (decisão de Ricardo)
 

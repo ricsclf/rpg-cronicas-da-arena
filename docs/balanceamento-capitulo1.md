@@ -1,9 +1,9 @@
 # Capítulo 1 — Combates e balanceamento vigente
 
-Atualizado em 23/12/2026. Decisões de design de Ricardo. Substitui as propostas de números/mecânicas anteriores do Capítulo 1. Não é implementação nem demonstração de playtest. As habilidades atuais, atributos, equipamento e progressão ficam em [Progressão, equipamentos e desbloqueios](progressao-e-desbloqueios.md).
+Atualizado em 24/12/2026 (pets). Decisões de design de Ricardo. Substitui as propostas de números/mecânicas anteriores do Capítulo 1. Não é implementação nem demonstração de playtest. As habilidades atuais, atributos, equipamento e progressão ficam em [Progressão, equipamentos e desbloqueios](progressao-e-desbloqueios.md).
 
 ## Companheira
-A irmã (ladina) luta automaticamente durante o Capítulo 1, acompanhando o protagonista. No Capítulo 2, o jogador desbloqueia pets, que assumem sua função de companheiros. O modelo de balanceamento usa um ataque de alvo único por ação do protagonista, igual a 30% do ATK ofensivo de referência do nível, sem veneno nem QT; kit definitivo, alvo e HP próprio ainda a definir.
+A irmã (ladina) luta automaticamente durante o Capítulo 1, acompanhando o protagonista. **Pets só depois do Capítulo 3** (decisão de Ricardo, 24/12/2026); no Capítulo 2 o protagonista joga solo nas fases iniciais. O modelo de balanceamento usa um ataque de alvo único por ação do protagonista, igual a 30% do ATK ofensivo de referência do nível, sem veneno nem QT; kit definitivo, alvo e HP próprio ainda a definir.
 
 A revisão aprovada aumenta HP dos chefes em 15% e seus danos normal e forte em 10%, com arredondamento para cima. Não altera minions nem o urso comum.
 
