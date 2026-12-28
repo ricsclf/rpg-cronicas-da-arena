@@ -36,7 +36,7 @@ A Sentinela fica arquivada, não removida. Cada classe possui sete habilidades n
 - Barra de ação baseada em VEL: personagens mais rápidos podem ganhar ações consecutivas.
 - Veneno: 25% ATK da origem por stack/tick; Druida de dia 35%. Veneno compartilha dano na matilha e javalis, não reflete no Quebra-Portões.
 - QT: minion fraco 100, forte 300, miniboss 500, boss de capítulo 1000; quebra cancela ataque carregado, perde próxima ação, restaura barra. Básico 20, single 100, área 50 por alvo; exceções pesadas por ficha.
-- Reação defensiva de 2 segundos contra golpe forte; bloqueio total, esquiva ou intangibilidade por 30% MP base. Kaelith impede reação especial no golpe carregado.
+- [Combate por turnos acelerado](docs/combate-por-turnos-acelerado.md) (28/12/2026). O jogador escolhe a habilidade em câmera lenta, encadeia movimentos e reduz o dano ao reagir na direção e no momento certos. A defesa total por 30% de MP foi retirada.
 - Custos sobre MP base do nível (não MP total): Emboscada 20%, Suprema 25%; Concentrar recupera 25% MP total e consome a ação. Outros custos de habilidade seguem em definição.
 - Cura recebe WIS sobre o valor original; escudos, roubo/transferência não recebem WIS. Na planilha de balanceamento, há teto de cura ativa de 40% HP por alvo/ação e, como regra futura de PvP, dano direto limitado a 45% do HP máximo do alvo por ação; validar em protótipo.
 

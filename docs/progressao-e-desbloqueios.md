@@ -34,7 +34,7 @@ Precisão não é concedida por STR, INT ou DEX. HP = 100 + 20×END; ATK = 10 + 
 ### Barra de ação, tenacidade e defesa
 - Barras enchem na proporção da VEL; reinicia apenas a barra de quem age. Velocidade maior pode gerar turnos consecutivos. Desempates e contagem exata de duração ainda a validar.
 - Tenacidade: minion fraco 100; forte 300; miniboss 500; chefe de capítulo 1000. Ao zerar a barra, cancela eventual ataque carregado, perde próxima ação e restaura a barra máxima. QT padrão: básico 20, single 100, área 50 por inimigo. Exceções de classes pesadas conforme o kit; QT uma vez por ação por inimigo, não por projétil. Curas, buffs exclusivamente aliados, ataques de invocações, veneno e reflexões: 0 QT. Bônus STR, equipe e passiva do Caçador são aditivos.
-- Ataques fortes de miniboss/boss têm aviso e janela de 2 segundos para reação defensiva: bloqueio completo (Paladino), esquiva (Arqueiro), intangibilidade (Sacerdote); custo 30% MP base, não gasta ação. Kaelith impede essa reação específica no golpe carregado, mas precisão/esquiva normais continuam valendo.
+- [Combate por turnos acelerado](combate-por-turnos-acelerado.md) (28/12/2026). A escolha de habilidade dura cerca de 5 segundos em câmera lenta. Os combos têm 4 continuações boas, 2 médias e 2 ruins. A defesa depende da direção e do momento da reação. Foi retirada a defesa total por 30% do MP base. A janela de defesa e o tratamento do golpe carregado de Kaelith ainda serão definidos.
 - Custos de habilidade usam MP base por nível, excluindo pontos livres e equipamento. Emboscada 20%; Suprema 25%; demais custos por habilidade a fechar. Concentrar universal recupera 25% do MP máximo total, ao custo do turno. Não excede MP máximo.
 
 ## Equipamentos

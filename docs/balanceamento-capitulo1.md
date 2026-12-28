@@ -2,6 +2,8 @@
 
 Atualizado em 24/12/2026 (pets). Decisões de design de Ricardo. Substitui as propostas de números/mecânicas anteriores do Capítulo 1. Não é implementação nem demonstração de playtest. As habilidades atuais, atributos, equipamento e progressão ficam em [Progressão, equipamentos e desbloqueios](progressao-e-desbloqueios.md).
 
+**Revisão de 28/12/2026.** O [combate por turnos acelerado](combate-por-turnos-acelerado.md) substitui a reação defensiva anterior. Os números e as simulações abaixo foram preservados como referência e ainda não incorporam os combos e a defesa direcional.
+
 ## Companheira
 A irmã (ladina) luta automaticamente durante o Capítulo 1, acompanhando o protagonista. **Pets só depois do Capítulo 3** (decisão de Ricardo, 24/12/2026); no Capítulo 2 o protagonista joga solo nas fases iniciais. O modelo de balanceamento usa um ataque de alvo único por ação do protagonista, igual a 30% do ATK ofensivo de referência do nível, sem veneno nem QT; kit definitivo, alvo e HP próprio ainda a definir.
 
@@ -25,13 +27,13 @@ Todos os combates do capítulo 1 são diurnos. Fases 1 e 2 têm animais normais;
 | 5 · Elfo tanque | Antes de Kaelith | 200 | 10 | 80 | 300 | Provoca rodada sim, rodada não. | H7 no trio élfico. |
 | 5 · Elfo DPS | Antes de Kaelith | 100 | 30 | 80 | 300 | Aplica veneno ao atacar. |  |
 | 5 · Elfo curandeiro | Antes de Kaelith | A definir | — | 80 | 300 | Cura 15 no aliado com menos HP a cada turno; a cada 3 rodadas cura em área. | HP e demais valores a definir. |
-| 5 · Kaelith / Sentinela | Lv7 obrigatório | 1150 | 55 | 120 | 1000 | Ganha 2 cargas por turno normal (máx. 10), anuncia/carrega por mais um turno e desfere 220 de dano, precisão 100%. Ao sofrer ataque, +10% à barra de ação (interpretação usada na simulação). Golpe carregado não permite reação defensiva de 30% de MP; esquiva/penalidade de precisão normais continuam possíveis. Causa +50% de dano contra escudos, sem amplificar dano excedente ao HP, e reduz em 20% a cura recebida pelo jogador durante a batalha. | H8 (Suprema) liberada. Set incomum Lv6 obtido pela exploração. |
+| 5 · Kaelith / Sentinela | Lv7 obrigatório | 1150 | 55 | 120 | 1000 | Ganha 2 cargas por turno normal (máx. 10), anuncia/carrega por mais um turno e desfere 220 de dano, precisão 100%. Ao sofrer ataque, +10% à barra de ação (interpretação usada na simulação). A defesa direcional contra o golpe carregado ainda está em aberto. A simulação anterior excluía a reação especial e mantinha a esquiva e as penalidades de precisão normais. Causa +50% de dano contra escudos, sem amplificar dano excedente ao HP, e reduz em 20% a cura recebida pelo jogador durante a batalha. | H8 (Suprema) liberada. Set incomum Lv6 obtido pela exploração. |
 | Kaelith · postura defensiva | Ao atingir metade do HP | 575 | 55 | 120 | 300 | Continua atacando, sem ganhar cargas; recupera 50 HP por turno da postura. Quebrar a barra de 300 QT encerra a postura e permite voltar a causar dano direto. | Uma postura a 50% HP e imunidade ao dano direto durante ela: regra considerada na simulação aprovada; detalhes de transição a validar no protótipo. |
 | Kaelith · fúria | Turnos 10 / 15 / 20 |  |  |  |  | A partir do turno 10: +50% dano (83/330); 15: +100% (110/440); 20: +1000% (605/2420). Estágios substituem o anterior. | Contagem pelos turnos próprios da chefe no modelo. |
 | Vitória no capítulo | Derrotar Kaelith |  |  |  |  | Desbloqueia Arena Orc, Druida (média), Feiticeiro (leve), Caçador (pesada) e troca de classe em combate. | Festa orc como apresentação narrativa é proposta. |
 
 ## Sequência e explicações
-- O tutorial ensina a reação defensiva nos ataques fortes; não há cura entre os cães e o líder. Na fase 1, a luta contra o Bruxo ensina a quebra de Tenacidade e a interrupção do ataque carregado. H3 das classes está disponível.
+- O tutorial ensina a identificar o lado do ataque e o momento de reagir. Não há cura entre os cães e o líder. Na fase 1, a luta contra o Bruxo ensina a quebra de Tenacidade e a interrupção do ataque carregado. H3 das classes está disponível.
 - Fase 2: H4 somente quando o guardião atingir cinco cargas e anunciar o golpe. Após sua derrota, aldeões presenteiam o jogador com o set comum Lv4. A partir daí, equipamentos podem ser obtidos por exploração e conteúdo.
 - Na fase 3, a matilha compartilha o dano, inclusive veneno, sem propagação recursiva. Após a matilha, recuperar HP antes de enfrentar o boi.
 - Fase 4: minions e miniboss entram na mesma batalha antes da entrada no acampamento; H6 disponível. Dano dobrado contra escudos não precisa dobrar dano excedente ao HP (interpretação do modelo); redução de cura dos menores dura 2 turnos e é renovável (não cumulativa no modelo).
